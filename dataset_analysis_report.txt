@@ -1,0 +1,8 @@
+TRUCK DAMAGE DETECTION DATASET ANALYSIS REPORT
+============================================================
+
+Total Images: 1247
+Total Annotations: 2420
+Class Imbalance Ratio: 3.14:1
+Quality Issues: 0
+Annotation Issues: 34

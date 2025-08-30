@@ -1,0 +1,29 @@
+# Core ML dependencies
+ultralytics>=8.3.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing
+Pillow>=9.0.0
+opencv-python>=4.8.0
+
+# Web framework
+Flask>=2.3.0
+Werkzeug>=2.3.0
+
+# PDF generation
+fpdf>=1.7.2
+
+# System monitoring
+psutil>=5.9.0
+
+# Additional utilities
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Development dependencies (optional)
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
+

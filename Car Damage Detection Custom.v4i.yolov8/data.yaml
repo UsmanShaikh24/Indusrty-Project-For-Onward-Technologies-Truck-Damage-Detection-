@@ -1,0 +1,13 @@
+# YOLO Dataset Configuration
+# Dataset: Truck Damage Detection
+
+# Paths
+path: ../Car Damage Detection.v4i.yolov8  # Dataset root directory
+train: train/images  # Train images (relative to 'path')
+val: valid/images    # Validation images (relative to 'path')
+test: test/images    # Test images (relative to 'path')
+
+# Classes
+nc: 7  # Number of classes
+names: ['Bonnet', 'Bumper', 'Dickey', 'Door', 'Fender', 'Light', 'Windshield']  # Class names
+
